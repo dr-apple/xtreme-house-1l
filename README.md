@@ -19,6 +19,8 @@ Web interface, update and backup come from [xtreme-house-core](https://github.co
 - Web interface in German and English, light and dark, optional password
 - Backup of the settings, credentials encrypted
 
+> **Status 0.1.0.** Tested on the Shelly 1L, not yet with a connected load, real buttons or without a neutral wire. All test cases: [test matrix](docs/testmatrix.md) (German).
+
 The Shelly 1L does not measure power, so there is no consumption and no overload protection.
 
 ## Installation

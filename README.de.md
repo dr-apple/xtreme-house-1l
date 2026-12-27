@@ -19,6 +19,8 @@ Weboberfläche, Update und Sicherung stammen aus [xtreme-house-core](https://git
 - Weboberfläche auf Deutsch und Englisch, hell und dunkel, optional mit Passwort
 - Sicherung der Einstellungen, Zugangsdaten verschlüsselt
 
+> **Stand 0.1.0.** Am Shelly 1L geprüft, noch ohne angeschlossene Last, echte Taster und Betrieb ohne Neutralleiter. Alle Testfälle: [Testmatrix](docs/testmatrix.md).
+
 Der Shelly 1L misst keine Leistung, deshalb gibt es hier weder Verbrauch noch Überlastschutz.
 
 ## Installation
