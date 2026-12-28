@@ -20,7 +20,7 @@ Weboberfläche, Update und Sicherung stammen aus [xtreme-house-core](https://git
 - Im Netzwerk unter dem Gerätenamen erreichbar, z. B. `http://kueche-licht.local`, ohne Namen unter `http://xh1l-<id>.local` (ab 0.1.1)
 - Sicherung der Einstellungen, Zugangsdaten verschlüsselt
 
-> **Stand 0.1.1.** Am Shelly 1L geprüft, noch ohne angeschlossene Last, echte Taster und Betrieb ohne Neutralleiter. Alle Testfälle: [Testmatrix](docs/testmatrix.md).
+> **Stand 0.1.1.** Am Shelly 1L geprüft, auch mit echtem Taster, noch nicht mit angeschlossener Last oder ohne Neutralleiter. Alle Testfälle: [Testmatrix](docs/testmatrix.md).
 
 Der Shelly 1L misst keine Leistung, deshalb gibt es hier weder Verbrauch noch Überlastschutz.
 

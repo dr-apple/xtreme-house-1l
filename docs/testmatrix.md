@@ -2,7 +2,9 @@
 
 **Stand 27.12.2026, Version 0.1.0:** 38 Fälle am Shelly 1L geprüft, alle bestanden. Tastendrücke kamen über die Testeingabe der Firmware (`/api/input`), die Übertemperatur aus dem Testbau `sim`.
 
-Noch offen: echte Taster und Schalter an den Klemmen, angeschlossene Last, Betrieb ohne Neutralleiter, WLAN-Reset durch fünfmal Aus- und Einschalten.
+**28.12.2026, Version 0.1.1:** echter Taster an der Klemme schaltet das Relais. Update von 0.1.0 per WLAN, Einstellungen und Zeitplan bleiben erhalten.
+
+Noch offen: echter Schalter an den Klemmen, angeschlossene Last, Betrieb ohne Neutralleiter, WLAN-Reset durch fünfmal Aus- und Einschalten.
 
 | Bereich | Geprüft |
 |---|---|

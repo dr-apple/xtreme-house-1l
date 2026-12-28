@@ -20,7 +20,7 @@ Web interface, update and backup come from [xtreme-house-core](https://github.co
 - Reachable in the network by its device name, e.g. `http://kitchen-light.local`, without a name at `http://xh1l-<id>.local` (from 0.1.1)
 - Backup of the settings, credentials encrypted
 
-> **Status 0.1.1.** Tested on the Shelly 1L, not yet with a connected load, real buttons or without a neutral wire. All test cases: [test matrix](docs/testmatrix.md) (German).
+> **Status 0.1.1.** Tested on the Shelly 1L, including a real button, not yet with a connected load or without a neutral wire. All test cases: [test matrix](docs/testmatrix.md) (German).
 
 The Shelly 1L does not measure power, so there is no consumption and no overload protection.
 
